@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-11-30**
+**最新更新：2026-12-01**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 28,854 | 1,221 stars today | A Claude Code skill bundle for bug hunting and external red-team work - 85 sk... |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 330,025 | 826 stars today | An agentic skills framework & software development methodology that works. |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 68,325 | 622 stars today | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianythi... |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 73,118 | 353 stars today | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 20,427 | 175 stars today | Cursor plugin specification and official plugins |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 213,103 | 655 stars today | Knowledge infrastructure to make your agents smarter. Search, scrape and acce... |
-| 7 | [nginx/nginx](https://github.com/nginx/nginx) | C | 33,894 | 94 stars today | The official NGINX Open Source repository. |
-| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | C++ | 13,187 | 101 stars today | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | 75,629 | 530 stars today | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Fact... |
-| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 77,625 | 552 stars today | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polym... |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 30,940 | 1,590 stars today | A Claude Code skill bundle for bug hunting and external red-team work - 85 sk... |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 331,295 | 1,020 stars today | An agentic skills framework & software development methodology that works. |
+| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 69,152 | 617 stars today | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianythi... |
+| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 74,085 | 696 stars today | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
+| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 20,740 | 231 stars today | Cursor plugin specification and official plugins |
+| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 214,124 | 814 stars today | Firecrawl is the knowledge infrastructure to make your agents smarter. It con... |
+| 7 | [nginx/nginx](https://github.com/nginx/nginx) | C | 34,095 | 145 stars today | The official NGINX Open Source repository. |
+| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | C++ | 13,398 | 165 stars today | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
+| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | 76,779 | 893 stars today | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Fact... |
+| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 78,614 | 754 stars today | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polym... |
 
 ---
 
 ## 历史归档
 
+- [2026-12-01](daily/2026-12-01.md)
 - [2026-11-30](daily/2026-11-30.md)
 - [2026-11-29](daily/2026-11-29.md)
 - [2026-11-28](daily/2026-11-28.md)
@@ -54,8 +55,7 @@
 - [2026-11-04](daily/2026-11-04.md)
 - [2026-11-03](daily/2026-11-03.md)
 - [2026-11-02](daily/2026-11-02.md)
-- [2026-11-01](daily/2026-11-01.md)
-- ... 共 63 天，查看 [daily/](daily/) 目录
+- ... 共 64 天，查看 [daily/](daily/) 目录
 
 ---
 
