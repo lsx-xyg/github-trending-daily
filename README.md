@@ -10,16 +10,16 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 34,368 | 1,418 stars today | A Claude Code skill bundle for bug hunting and external red-team work - 85 sk... |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 332,216 | 906 stars today | An agentic skills framework & software development methodology that works. |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 70,492 | 588 stars today | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianythi... |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 75,266 | 512 stars today | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 21,354 | 287 stars today | Cursor plugin specification and official plugins |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 216,198 | 969 stars today | Firecrawl is the knowledge infrastructure to make your agents smarter. It con... |
-| 7 | [nginx/nginx](https://github.com/nginx/nginx) | C | 34,347 | 119 stars today | The official NGINX Open Source repository. |
-| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | C++ | 13,735 | 128 stars today | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | 78,531 | 761 stars today | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Fact... |
-| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 80,188 | 687 stars today | The #1 agentic social search engine. AI agent skill that researches any topic... |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 338,923 | 743 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | 90,865 | 47 stars today | Bitcoin Core integration/staging tree |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 16,706 | 222 stars today | The Open Standard for Generative UI |
+| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | 20,176 | 291 stars today |  |
+| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | - | 21,193 | 58 stars today | 🎓 Um caminho para a educação autodidata em Ciência da Computação! |
+| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | Kotlin | 2,874 | 134 stars today | A lightweight, LXC-like container runtime for Android and Linux. Run full Lin... |
+| 7 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | 31,084 | 102 stars today | Infisical is the open-source platform for securing secrets, certificates, acc... |
+| 8 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 21,515 | 279 stars today | Cursor plugin specification and official plugins |
+| 9 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | 60,441 | 156 stars today | Chrome DevTools for coding agents |
+| 10 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | TypeScript | 124,719 | 212 stars today | TradingAgents: Towards Agentic Finance Research |
 
 ---
 
