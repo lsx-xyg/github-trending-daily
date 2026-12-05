@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-04**
+**最新更新：2026-12-05**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 338,923 | 743 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | 90,865 | 47 stars today | Bitcoin Core integration/staging tree |
-| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 16,706 | 222 stars today | The Open Standard for Generative UI |
-| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | 20,176 | 291 stars today |  |
-| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | - | 21,193 | 58 stars today | 🎓 Um caminho para a educação autodidata em Ciência da Computação! |
-| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | Kotlin | 2,874 | 134 stars today | A lightweight, LXC-like container runtime for Android and Linux. Run full Lin... |
-| 7 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | 31,084 | 102 stars today | Infisical is the open-source platform for securing secrets, certificates, acc... |
-| 8 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 21,515 | 279 stars today | Cursor plugin specification and official plugins |
-| 9 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | 60,441 | 156 stars today | Chrome DevTools for coding agents |
-| 10 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | TypeScript | 124,719 | 212 stars today | TradingAgents: Towards Agentic Finance Research |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 339,697 | 694 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | 91,085 | 49 stars today | Bitcoin Core integration/staging tree |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 17,355 | 231 stars today | The Open Standard for Generative UI |
+| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | 20,490 | 297 stars today |  |
+| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | - | 21,343 | 59 stars today | 🎓 Um caminho para a educação autodidata em Ciência da Computação! |
+| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | Kotlin | 3,147 | 135 stars today | A lightweight, LXC-like container runtime for Android and Linux. Run full Lin... |
+| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 7,269 | 28 stars today | Autonomous Hacking Agent for Red Team |
+| 8 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | 31,452 | 66 stars today | Infisical is the open-source platform for securing secrets, certificates, acc... |
+| 9 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 21,701 | 279 stars today | Cursor plugin specification and official plugins |
+| 10 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | 60,669 | 158 stars today | Chrome DevTools for coding agents |
 
 ---
 
 ## 历史归档
 
+- [2026-12-05](daily/2026-12-05.md)
 - [2026-12-04](daily/2026-12-04.md)
 - [2026-12-03](daily/2026-12-03.md)
 - [2026-12-01](daily/2026-12-01.md)
@@ -54,8 +55,7 @@
 - [2026-11-07](daily/2026-11-07.md)
 - [2026-11-06](daily/2026-11-06.md)
 - [2026-11-05](daily/2026-11-05.md)
-- [2026-11-04](daily/2026-11-04.md)
-- ... 共 66 天，查看 [daily/](daily/) 目录
+- ... 共 67 天，查看 [daily/](daily/) 目录
 
 ---
 
