@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-06**
+**最新更新：2026-12-07**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | 32,061 | 499 stars today | Infisical is the open-source platform for securing secrets, certificates, acc... |
-| 2 | [jundot/omlx](https://github.com/jundot/omlx) | Python | 24,526 | 81 stars today | LLM inference server with continuous batching & SSD caching for Apple Silicon... |
-| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 81,289 | 181 stars today | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen... |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 340,611 | 1,125 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| 5 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | 91,339 | 307 stars today | Bitcoin Core integration/staging tree |
-| 6 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | 52,158 | 804 stars today | Big AI models on any consumer hardware: one-click install for Windows / Linux... |
-| 7 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | C++ | 137,694 | 173 stars today | LLM inference in C/C++ |
-| 8 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 21,941 | 274 stars today | Cursor plugin specification and official plugins |
-| 9 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 18,380 | 964 stars today | The Open Standard for Generative UI |
-| 10 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | 77,403 | 397 stars today | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other ha... |
+| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | 54,468 | 1,170 stars today | Big AI models on any consumer hardware: one-click install for Windows / Linux... |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | 91,797 | 276 stars today | Bitcoin Core integration/staging tree |
+| 3 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | 21,527 | 427 stars today |  |
+| 4 | [jundot/omlx](https://github.com/jundot/omlx) | Python | 24,814 | 306 stars today | LLM inference server with continuous batching & SSD caching for Apple Silicon... |
+| 5 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | C++ | 3,542 | 304 stars today | Local inference engine optimized for NVIDIA Blackwell |
+| 6 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | 32,683 | 702 stars today | Infisical is the open-source platform for securing secrets, certificates, acc... |
+| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | 61,430 | 405 stars today | Chrome DevTools for coding agents |
+| 8 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | 7,533 | 2,723 stars today | Agent skill: design any process, idea, or problem into an ICM workspace (fold... |
+| 9 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 81,757 | 476 stars today | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen... |
+| 10 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 19,549 | 1,056 stars today | The Open Standard for Generative UI |
 
 ---
 
 ## 历史归档
 
+- [2026-12-07](daily/2026-12-07.md)
 - [2026-12-06](daily/2026-12-06.md)
 - [2026-12-05](daily/2026-12-05.md)
 - [2026-12-04](daily/2026-12-04.md)
@@ -54,8 +55,7 @@
 - [2026-11-09](daily/2026-11-09.md)
 - [2026-11-08](daily/2026-11-08.md)
 - [2026-11-07](daily/2026-11-07.md)
-- [2026-11-06](daily/2026-11-06.md)
-- ... 共 68 天，查看 [daily/](daily/) 目录
+- ... 共 69 天，查看 [daily/](daily/) 目录
 
 ---
 
