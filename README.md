@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-08**
+**最新更新：2026-12-09**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | 9,392 | 1,293 stars today | Agent skill: design any process, idea, or problem into an ICM workspace (fold... |
-| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | 56,957 | 2,852 stars today | Big AI models on any consumer hardware: one-click install for Windows / Linux... |
-| 3 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | 92,155 | 573 stars today | Bitcoin Core integration/staging tree |
-| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 21,027 | 1,306 stars today | The Open Standard for Generative UI |
-| 5 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | 33,233 | 582 stars today | Infisical is the open-source platform for securing secrets, certificates, acc... |
-| 6 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | C++ | 4,276 | 523 stars today | Local inference engine optimized for NVIDIA Blackwell |
-| 7 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | 12,234 | 1,026 stars today | Open source inference engine that spreads models across your GPU, RAM, and SS... |
-| 8 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 82,290 | 483 stars today | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen... |
-| 9 | [jundot/omlx](https://github.com/jundot/omlx) | Python | 25,078 | 305 stars today | LLM inference server with continuous batching & SSD caching for Apple Silicon... |
-| 10 | [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | - | 54,814 | 1,780 stars today | A curated list of awesome remote jobs and resources. Inspired byhttps://githu... |
+| 1 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | 62,450 | 398 stars today | Chrome DevTools for coding agents |
+| 2 | [helm/helm](https://github.com/helm/helm) | Go | 30,795 | 23 stars today | The Kubernetes Package Manager |
+| 3 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | 10,270 | 1,709 stars today | Agent skill: design any process, idea, or problem into an ICM workspace (fold... |
+| 4 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | TypeScript | 83,553 | 129 stars today | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordin... |
+| 5 | [prettier/prettier](https://github.com/prettier/prettier) | JavaScript | 52,777 | 19 stars today | Prettier is an opinionated code formatter. |
+| 6 | [fluxcd/flux2](https://github.com/fluxcd/flux2) | Go | 8,766 | 13 stars today | Open and extensible continuous delivery solution for Kubernetes. Powered by G... |
+| 7 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Python | 82,626 | 219 stars today | Learn AI Engineering! Learn it. Build it. Ship it for others. |
+| 8 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 21,802 | 1,187 stars today | The Open Standard for Generative UI |
+| 9 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Java | 79,167 | 18 stars today | Free and Open Source, Distributed, RESTful Search Engine |
+| 10 | [nodejs/node](https://github.com/nodejs/node) | JavaScript | 123,788 | 45 stars today | Node.js JavaScript runtime ✨🐢🚀✨ |
 
 ---
 
 ## 历史归档
 
+- [2026-12-09](daily/2026-12-09.md)
 - [2026-12-08](daily/2026-12-08.md)
 - [2026-12-07](daily/2026-12-07.md)
 - [2026-12-06](daily/2026-12-06.md)
@@ -54,8 +55,7 @@
 - [2026-11-11](daily/2026-11-11.md)
 - [2026-11-10](daily/2026-11-10.md)
 - [2026-11-09](daily/2026-11-09.md)
-- [2026-11-08](daily/2026-11-08.md)
-- ... 共 70 天，查看 [daily/](daily/) 目录
+- ... 共 71 天，查看 [daily/](daily/) 目录
 
 ---
 
