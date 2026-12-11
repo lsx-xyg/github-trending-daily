@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-10**
+**最新更新：2026-12-11**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | 21,098 | 845 stars today | Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Wor... |
-| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | 15,692 | 1,750 stars today | Open source inference engine that spreads models across your GPU, RAM, and SS... |
-| 3 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 35,638 | 438 stars today | Free, local plugin that keeps tool output out of your coding agent's context ... |
-| 4 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Python | 1,231 | 4 stars today | Salesforce's curated collection of agent skills for building applications. Op... |
-| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 269,858 | 376 stars today | The agent that grows with you |
-| 6 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | 69,012 | 2,236 stars today | Hindsight: Agent Memory That Learns |
-| 7 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | 10,484 | 1,193 stars today | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI... |
-| 8 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | 3,988 | 918 stars today | A GPU-accelerated, open-source UI framework for Rust that combines immediate ... |
-| 9 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | 91,969 | 104 stars today | Open-source real-time global intelligence dashboard, REST API, and MCP server... |
-| 10 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | TypeScript | 2,788 | 200 stars today | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 36,152 | 469 stars today | Free, local plugin that keeps tool output out of your coding agent's context ... |
+| 2 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | 84,446 | 453 stars today | A coding-agent skill for multi-phase security audits with independently verif... |
+| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | 22,618 | 1,555 stars today | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 /... |
+| 4 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | 92,642 | 673 stars today | Open-source real-time global intelligence dashboard, REST API, and MCP server... |
+| 5 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | 23,331 | 175 stars today | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、ne... |
+| 6 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | 70,248 | 1,288 stars today | Hindsight: Agent Memory That Learns |
+| 7 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Python | 1,441 | 213 stars today | Salesforce's curated collection of agent skills for building applications. Op... |
+| 8 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | TypeScript | 3,204 | 413 stars today | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
+| 9 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Python | 9,935 | 24 stars today | Private AI agents for highly regulated teams, and for anyone who wants AI on ... |
+| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | 208,858 | 645 stars today | Makes your AI agent think like the laziest senior dev in the room. The best c... |
 
 ---
 
 ## 历史归档
 
+- [2026-12-11](daily/2026-12-11.md)
 - [2026-12-10](daily/2026-12-10.md)
 - [2026-12-09](daily/2026-12-09.md)
 - [2026-12-08](daily/2026-12-08.md)
@@ -54,8 +55,7 @@
 - [2026-11-13](daily/2026-11-13.md)
 - [2026-11-12](daily/2026-11-12.md)
 - [2026-11-11](daily/2026-11-11.md)
-- [2026-11-10](daily/2026-11-10.md)
-- ... 共 72 天，查看 [daily/](daily/) 目录
+- ... 共 73 天，查看 [daily/](daily/) 目录
 
 ---
 
