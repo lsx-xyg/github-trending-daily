@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-14**
+**最新更新：2026-12-16**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 102,518 | 2,731 stars today | Open-source AI video editor: edit your own footage, or create and remake any ... |
-| 2 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 39,837 | 1,059 stars today | Free, local plugin that keeps tool output out of your coding agent's context ... |
-| 3 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Go | 4,567 | 134 stars today | Open-source, self-hosted customer support desk in a single binary. A lightwei... |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 12,232 | 87 stars today | Minecraft 26.3 rewritten in Rust. |
-| 5 | [openai/skills](https://github.com/openai/skills) | Python | 29,624 | 99 stars today | Skills Catalog for Codex |
-| 6 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | 79,597 | 500 stars today | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other ha... |
-| 7 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | 13,846 | 1,646 stars today | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platfor... |
-| 8 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Rust | 40,508 | 202 stars today | Hundreds of models & providers. One command to find what runs on your hardware. |
-| 9 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | 53,752 | 83 stars today | Shannon is an AI pentester for web applications and APIs. It analyzes your so... |
-| 10 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 271,965 | 576 stars today | The agent that grows with you |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 15,344 | 1,689 stars today | Autonomous Hacking Agent for Red Team |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 106,243 | 3,188 stars today | Open-source AI video editor: edit your own footage, or create and remake any ... |
+| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 272,808 | 671 stars today | The agent that grows with you |
+| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 13,711 | 1,215 stars today | Minecraft 26.3 rewritten in Rust. |
+| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | 17,142 | 2,655 stars today | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platfor... |
+| 6 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 338,326 | 589 stars today | An agentic skills framework & software development methodology that works. |
+| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 40,981 | 970 stars today | Free, local plugin that keeps tool output out of your coding agent's context ... |
+| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Python | 49,374 | 109 stars today | Kronos: A Foundation Model for the Language of Financial Markets |
+| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 347,995 | 904 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 1,646 | 616 stars today | A fast, native Microsoft Teams chat client. |
 
 ---
 
 ## 历史归档
 
+- [2026-12-16](daily/2026-12-16.md)
 - [2026-12-14](daily/2026-12-14.md)
 - [2026-12-13](daily/2026-12-13.md)
 - [2026-12-12](daily/2026-12-12.md)
@@ -54,8 +55,7 @@
 - [2026-11-17](daily/2026-11-17.md)
 - [2026-11-16](daily/2026-11-16.md)
 - [2026-11-15](daily/2026-11-15.md)
-- [2026-11-14](daily/2026-11-14.md)
-- ... 共 76 天，查看 [daily/](daily/) 目录
+- ... 共 77 天，查看 [daily/](daily/) 目录
 
 ---
 
