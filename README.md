@@ -10,16 +10,16 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 15,344 | 1,689 stars today | Autonomous Hacking Agent for Red Team |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 106,243 | 3,188 stars today | Open-source AI video editor: edit your own footage, or create and remake any ... |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 272,808 | 671 stars today | The agent that grows with you |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 13,711 | 1,215 stars today | Minecraft 26.3 rewritten in Rust. |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | 17,142 | 2,655 stars today | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platfor... |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 338,326 | 589 stars today | An agentic skills framework & software development methodology that works. |
-| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 40,981 | 970 stars today | Free, local plugin that keeps tool output out of your coding agent's context ... |
-| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Python | 49,374 | 109 stars today | Kronos: A Foundation Model for the Language of Financial Markets |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 347,995 | 904 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 1,646 | 616 stars today | A fast, native Microsoft Teams chat client. |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 17,049 | 1,685 stars today | Autonomous Hacking Agent for Red Team |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 107,686 | 3,193 stars today | Open-source AI video editor: edit your own footage, or create and remake any ... |
+| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 273,326 | 672 stars today | The agent that grows with you |
+| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 14,406 | 1,216 stars today | Minecraft 26.3 rewritten in Rust. |
+| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | 18,168 | 2,654 stars today | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platfor... |
+| 6 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 338,874 | 588 stars today | An agentic skills framework & software development methodology that works. |
+| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 41,525 | 968 stars today | Free, local plugin that keeps tool output out of your coding agent's context ... |
+| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Python | 49,617 | 76 stars today | Kronos: A Foundation Model for the Language of Financial Markets |
+| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 348,879 | 953 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 2,182 | 621 stars today | A fast, native Microsoft Teams chat client. |
 
 ---
 
