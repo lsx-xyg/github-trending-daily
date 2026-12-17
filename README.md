@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-16**
+**最新更新：2026-12-17**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 17,049 | 1,685 stars today | Autonomous Hacking Agent for Red Team |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 107,686 | 3,193 stars today | Open-source AI video editor: edit your own footage, or create and remake any ... |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 273,326 | 672 stars today | The agent that grows with you |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 14,406 | 1,216 stars today | Minecraft 26.3 rewritten in Rust. |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | 18,168 | 2,654 stars today | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platfor... |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 338,874 | 588 stars today | An agentic skills framework & software development methodology that works. |
-| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 41,525 | 968 stars today | Free, local plugin that keeps tool output out of your coding agent's context ... |
-| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Python | 49,617 | 76 stars today | Kronos: A Foundation Model for the Language of Financial Markets |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 348,879 | 953 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 2,182 | 621 stars today | A fast, native Microsoft Teams chat client. |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | 10,267 | 620 stars today | OpenAI Plugins |
+| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 2,673 | 825 stars today | A fast, native Microsoft Teams chat client. |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 108,794 | 2,118 stars today | Open-source AI video editor: edit your own footage, or create and remake any ... |
+| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 71,489 | 753 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 349,793 | 1,313 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 18,126 | 2,614 stars today | Autonomous Hacking Agent for Red Team |
+| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | 1,933 | 523 stars today | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS a... |
+| 8 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 14,892 | 1,040 stars today | Minecraft 26.3 rewritten in Rust. |
+| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Python | 10,974 | 173 stars today |  |
+| 10 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Python | 3,392 | 6 stars today | Community maintained hardware plugin for vLLM on Huawei Ascend |
 
 ---
 
 ## 历史归档
 
+- [2026-12-17](daily/2026-12-17.md)
 - [2026-12-16](daily/2026-12-16.md)
 - [2026-12-14](daily/2026-12-14.md)
 - [2026-12-13](daily/2026-12-13.md)
@@ -54,8 +55,7 @@
 - [2026-11-18](daily/2026-11-18.md)
 - [2026-11-17](daily/2026-11-17.md)
 - [2026-11-16](daily/2026-11-16.md)
-- [2026-11-15](daily/2026-11-15.md)
-- ... 共 77 天，查看 [daily/](daily/) 目录
+- ... 共 78 天，查看 [daily/](daily/) 目录
 
 ---
 
