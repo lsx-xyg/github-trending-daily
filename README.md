@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-17**
+**最新更新：2026-12-18**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | 10,267 | 620 stars today | OpenAI Plugins |
-| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 2,673 | 825 stars today | A fast, native Microsoft Teams chat client. |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 108,794 | 2,118 stars today | Open-source AI video editor: edit your own footage, or create and remake any ... |
-| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 71,489 | 753 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 349,793 | 1,313 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 18,126 | 2,614 stars today | Autonomous Hacking Agent for Red Team |
-| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | 1,933 | 523 stars today | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS a... |
-| 8 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 14,892 | 1,040 stars today | Minecraft 26.3 rewritten in Rust. |
-| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Python | 10,974 | 173 stars today |  |
-| 10 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Python | 3,392 | 6 stars today | Community maintained hardware plugin for vLLM on Huawei Ascend |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | 11,348 | 1,248 stars today | OpenAI Plugins |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 350,975 | 1,347 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 72,620 | 1,265 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
+| 4 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | 6,038 | 265 stars today | Skills for the Gemini API, SDK and model/agent interactions |
+| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 3,084 | 670 stars today | A fast, native Microsoft Teams chat client. |
+| 6 | [gofiber/fiber](https://github.com/gofiber/fiber) | Go | 40,996 | 385 stars today | ⚡️ Express inspired web framework written in Go |
+| 7 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | 65,390 | 218 stars today | openpilot is an operating system for robotics. Currently, it upgrades the dri... |
+| 8 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | 40,837 | 369 stars today | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kuberne... |
+| 9 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | 2,175 | 386 stars today | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step bac... |
+| 10 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 19,269 | 1,419 stars today | Autonomous Hacking Agent for Red Team |
 
 ---
 
 ## 历史归档
 
+- [2026-12-18](daily/2026-12-18.md)
 - [2026-12-17](daily/2026-12-17.md)
 - [2026-12-16](daily/2026-12-16.md)
 - [2026-12-14](daily/2026-12-14.md)
@@ -54,8 +55,7 @@
 - [2026-11-19](daily/2026-11-19.md)
 - [2026-11-18](daily/2026-11-18.md)
 - [2026-11-17](daily/2026-11-17.md)
-- [2026-11-16](daily/2026-11-16.md)
-- ... 共 78 天，查看 [daily/](daily/) 目录
+- ... 共 79 天，查看 [daily/](daily/) 目录
 
 ---
 
