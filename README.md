@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-18**
+**最新更新：2026-12-19**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | 11,348 | 1,248 stars today | OpenAI Plugins |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 350,975 | 1,347 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 72,620 | 1,265 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
-| 4 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | 6,038 | 265 stars today | Skills for the Gemini API, SDK and model/agent interactions |
-| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 3,084 | 670 stars today | A fast, native Microsoft Teams chat client. |
-| 6 | [gofiber/fiber](https://github.com/gofiber/fiber) | Go | 40,996 | 385 stars today | ⚡️ Express inspired web framework written in Go |
-| 7 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | 65,390 | 218 stars today | openpilot is an operating system for robotics. Currently, it upgrades the dri... |
-| 8 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | 40,837 | 369 stars today | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kuberne... |
-| 9 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | 2,175 | 386 stars today | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step bac... |
-| 10 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 19,269 | 1,419 stars today | Autonomous Hacking Agent for Red Team |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 352,117 | 1,243 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 4,121 | 677 stars today | Cinematic launch films and motion design from code, directed by your coding a... |
+| 3 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | 12,031 | 1,136 stars today | OpenAI Plugins |
+| 4 | [php/php-src](https://github.com/php/php-src) | C | 41,994 | 24 stars today | The PHP Interpreter |
+| 5 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | 6,610 | 718 stars today | Skills for the Gemini API, SDK and model/agent interactions |
+| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | 65,861 | 719 stars today | openpilot is an operating system for robotics. Currently, it upgrades the dri... |
+| 7 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 73,645 | 1,184 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
+| 8 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 340,482 | 712 stars today | An agentic skills framework & software development methodology that works. |
+| 9 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | Java | 4,057 | 68 stars today | Open, Multi-modal Catalog for Data & AI |
+| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 10,605 | 24 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQL... |
 
 ---
 
 ## 历史归档
 
+- [2026-12-19](daily/2026-12-19.md)
 - [2026-12-18](daily/2026-12-18.md)
 - [2026-12-17](daily/2026-12-17.md)
 - [2026-12-16](daily/2026-12-16.md)
@@ -54,8 +55,7 @@
 - [2026-11-20](daily/2026-11-20.md)
 - [2026-11-19](daily/2026-11-19.md)
 - [2026-11-18](daily/2026-11-18.md)
-- [2026-11-17](daily/2026-11-17.md)
-- ... 共 79 天，查看 [daily/](daily/) 目录
+- ... 共 80 天，查看 [daily/](daily/) 目录
 
 ---
 
