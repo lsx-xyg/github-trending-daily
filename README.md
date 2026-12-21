@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-20**
+**最新更新：2026-12-21**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [google/GNM](https://github.com/google/GNM) | Python | 3,025 | 351 stars today | An open ecosystem of parametric human models and perception stacks, starting ... |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 5,397 | 1,319 stars today | Cinematic launch films and motion design from code, directed by your coding a... |
-| 3 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 52,197 | 91 stars today | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI... |
-| 4 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | 482 | 21 stars today | The open framework AI agents use to share knowledge with one another. Pack kn... |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 353,114 | 1,170 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | 66,220 | 382 stars today | openpilot is an operating system for robotics. Currently, it upgrades the dri... |
-| 7 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 11,129 | 595 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQL... |
-| 8 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | Python | 4,147 | 304 stars today | PhysicsNeMo is an open-source framework for researching, implementing, traini... |
-| 9 | [antirez/ds4](https://github.com/antirez/ds4) | C | 24,880 | 77 stars today | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
-| 10 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | Python | 15,792 | 299 stars today | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude... |
+| 1 | [google/GNM](https://github.com/google/GNM) | Python | 4,441 | 1,240 stars today | An open ecosystem of parametric human models and perception stacks, starting ... |
+| 2 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | 878 | 327 stars today | The open framework AI agents use to share knowledge with one another. Pack kn... |
+| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 7,079 | 1,369 stars today | Cinematic launch films and motion design from code, directed by your coding a... |
+| 4 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | TypeScript | 23,409 | 57 stars today | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applic... |
+| 5 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | 23,115 | 180 stars today | High performance coding agent harness written in Rust, built for heavy multi-... |
+| 6 | [antirez/ds4](https://github.com/antirez/ds4) | C | 25,082 | 202 stars today | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
+| 7 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 52,870 | 613 stars today | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI... |
+| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | 31,026 | 352 stars today |  |
+| 9 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | Python | 13,029 | 188 stars today | claude-red is a curated library of offensive security skills designed for the... |
+| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 11,864 | 533 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQL... |
 
 ---
 
 ## 历史归档
 
+- [2026-12-21](daily/2026-12-21.md)
 - [2026-12-20](daily/2026-12-20.md)
 - [2026-12-19](daily/2026-12-19.md)
 - [2026-12-18](daily/2026-12-18.md)
@@ -54,8 +55,7 @@
 - [2026-11-22](daily/2026-11-22.md)
 - [2026-11-21](daily/2026-11-21.md)
 - [2026-11-20](daily/2026-11-20.md)
-- [2026-11-19](daily/2026-11-19.md)
-- ... 共 81 天，查看 [daily/](daily/) 目录
+- ... 共 82 天，查看 [daily/](daily/) 目录
 
 ---
 
