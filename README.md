@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-21**
+**最新更新：2026-12-22**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [google/GNM](https://github.com/google/GNM) | Python | 4,441 | 1,240 stars today | An open ecosystem of parametric human models and perception stacks, starting ... |
-| 2 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | 878 | 327 stars today | The open framework AI agents use to share knowledge with one another. Pack kn... |
-| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 7,079 | 1,369 stars today | Cinematic launch films and motion design from code, directed by your coding a... |
-| 4 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | TypeScript | 23,409 | 57 stars today | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applic... |
-| 5 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | 23,115 | 180 stars today | High performance coding agent harness written in Rust, built for heavy multi-... |
-| 6 | [antirez/ds4](https://github.com/antirez/ds4) | C | 25,082 | 202 stars today | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
-| 7 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 52,870 | 613 stars today | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI... |
-| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | 31,026 | 352 stars today |  |
-| 9 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | Python | 13,029 | 188 stars today | claude-red is a curated library of offensive security skills designed for the... |
-| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 11,864 | 533 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQL... |
+| 1 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 53,593 | 753 stars today | 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI... |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 9,214 | 1,926 stars today | Cinematic launch films and motion design from code, directed by your coding a... |
+| 3 | [google/GNM](https://github.com/google/GNM) | Python | 7,028 | 1,839 stars today | An open ecosystem of parametric human models and perception stacks, starting ... |
+| 4 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | 4,252 | 1,134 stars today | The #1 Open Source Pentest Harness |
+| 5 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | 133,420 | 1,640 stars today | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cl... |
+| 6 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 12,690 | 793 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQL... |
+| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | 41,846 | 311 stars today | "Vibe-Trading: Your Personal Trading Agent" |
+| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | 12,029 | 678 stars today | the LLM vulnerability scanner |
+| 9 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | Python | 5,786 | 115 stars today | Get production-ready images, video, audio, and 3D from any AI agent: skills t... |
+| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript | 326,399 | 616 stars today | The agent harness performance optimization system. Skills, instincts, memory,... |
 
 ---
 
 ## 历史归档
 
+- [2026-12-22](daily/2026-12-22.md)
 - [2026-12-21](daily/2026-12-21.md)
 - [2026-12-20](daily/2026-12-20.md)
 - [2026-12-19](daily/2026-12-19.md)
@@ -54,8 +55,7 @@
 - [2026-11-23](daily/2026-11-23.md)
 - [2026-11-22](daily/2026-11-22.md)
 - [2026-11-21](daily/2026-11-21.md)
-- [2026-11-20](daily/2026-11-20.md)
-- ... 共 82 天，查看 [daily/](daily/) 目录
+- ... 共 83 天，查看 [daily/](daily/) 目录
 
 ---
 
