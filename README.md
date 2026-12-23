@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-22**
+**最新更新：2026-12-23**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 53,593 | 753 stars today | 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI... |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 9,214 | 1,926 stars today | Cinematic launch films and motion design from code, directed by your coding a... |
-| 3 | [google/GNM](https://github.com/google/GNM) | Python | 7,028 | 1,839 stars today | An open ecosystem of parametric human models and perception stacks, starting ... |
-| 4 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | 4,252 | 1,134 stars today | The #1 Open Source Pentest Harness |
-| 5 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | 133,420 | 1,640 stars today | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cl... |
-| 6 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 12,690 | 793 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQL... |
-| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | 41,846 | 311 stars today | "Vibe-Trading: Your Personal Trading Agent" |
-| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | 12,029 | 678 stars today | the LLM vulnerability scanner |
-| 9 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | Python | 5,786 | 115 stars today | Get production-ready images, video, audio, and 3D from any AI agent: skills t... |
-| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript | 326,399 | 616 stars today | The agent harness performance optimization system. Skills, instincts, memory,... |
+| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | 9,141 | 2,518 stars today | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, ... |
+| 2 | [google/GNM](https://github.com/google/GNM) | Python | 8,349 | 2,312 stars today | An open ecosystem of parametric human models and perception stacks, starting ... |
+| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | 12,215 | 568 stars today | A high-performance distributed file system designed to address the challenges... |
+| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | 8,081 | 324 stars today | Reverse engineer any website into a typed API client. Works with Claude Code,... |
+| 5 | [google/skills](https://github.com/google/skills) | Python | 26,786 | 117 stars today | Agent Skills for Google products and technologies |
+| 6 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 54,263 | 828 stars today | 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI... |
+| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | 42,533 | 838 stars today | "Vibe-Trading: Your Personal Trading Agent" |
+| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | 12,589 | 1,025 stars today | the LLM vulnerability scanner |
+| 9 | [google-research/harness2](https://github.com/google-research/harness2) | Python | 32,551 | 510 stars today |  |
+| 10 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 60,068 | 63 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architectur... |
 
 ---
 
 ## 历史归档
 
+- [2026-12-23](daily/2026-12-23.md)
 - [2026-12-22](daily/2026-12-22.md)
 - [2026-12-21](daily/2026-12-21.md)
 - [2026-12-20](daily/2026-12-20.md)
@@ -54,8 +55,7 @@
 - [2026-11-24](daily/2026-11-24.md)
 - [2026-11-23](daily/2026-11-23.md)
 - [2026-11-22](daily/2026-11-22.md)
-- [2026-11-21](daily/2026-11-21.md)
-- ... 共 83 天，查看 [daily/](daily/) 目录
+- ... 共 84 天，查看 [daily/](daily/) 目录
 
 ---
 
