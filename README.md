@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-23**
+**最新更新：2026-12-24**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | 9,141 | 2,518 stars today | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, ... |
-| 2 | [google/GNM](https://github.com/google/GNM) | Python | 8,349 | 2,312 stars today | An open ecosystem of parametric human models and perception stacks, starting ... |
-| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | 12,215 | 568 stars today | A high-performance distributed file system designed to address the challenges... |
-| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | 8,081 | 324 stars today | Reverse engineer any website into a typed API client. Works with Claude Code,... |
-| 5 | [google/skills](https://github.com/google/skills) | Python | 26,786 | 117 stars today | Agent Skills for Google products and technologies |
-| 6 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 54,263 | 828 stars today | 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI... |
-| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | 42,533 | 838 stars today | "Vibe-Trading: Your Personal Trading Agent" |
-| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | 12,589 | 1,025 stars today | the LLM vulnerability scanner |
-| 9 | [google-research/harness2](https://github.com/google-research/harness2) | Python | 32,551 | 510 stars today |  |
-| 10 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 60,068 | 63 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architectur... |
+| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | 29,608 | 14 stars today | The open source AI engineering platform for agents, LLMs, and ML models. MLfl... |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Python | 30,223 | 34 stars today | Data validation using Python type hints |
+| 3 | [apache/kafka](https://github.com/apache/kafka) | Java | 34,470 | 17 stars today | Apache Kafka - A distributed event streaming platform |
+| 4 | [solidjs/solid](https://github.com/solidjs/solid) | TypeScript | 37,216 | 1 star today | A declarative, efficient, and flexible JavaScript library for building user i... |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | JavaScript | 90,252 | 24 stars today | web development for the rest of us |
+| 6 | [golang/go](https://github.com/golang/go) | Go | 138,424 | 45 stars today | The Go programming language |
+| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | C++ | 29,186 | 5 stars today | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Libr... |
+| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | Python | 99,449 | 55 stars today | A high-throughput and memory-efficient inference and serving engine for LLMs |
+| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | 215,192 | 139 stars today | Fair-code workflow automation platform with native AI capabilities. Combine v... |
+| 10 | [electron/electron](https://github.com/electron/electron) | C++ | 124,545 | 17 stars today | Build cross-platform desktop apps with JavaScript, HTML, and CSS |
 
 ---
 
 ## 历史归档
 
+- [2026-12-24](daily/2026-12-24.md)
 - [2026-12-23](daily/2026-12-23.md)
 - [2026-12-22](daily/2026-12-22.md)
 - [2026-12-21](daily/2026-12-21.md)
@@ -54,8 +55,7 @@
 - [2026-11-25](daily/2026-11-25.md)
 - [2026-11-24](daily/2026-11-24.md)
 - [2026-11-23](daily/2026-11-23.md)
-- [2026-11-22](daily/2026-11-22.md)
-- ... 共 84 天，查看 [daily/](daily/) 目录
+- ... 共 85 天，查看 [daily/](daily/) 目录
 
 ---
 
