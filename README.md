@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-24**
+**最新更新：2026-12-25**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | 29,608 | 14 stars today | The open source AI engineering platform for agents, LLMs, and ML models. MLfl... |
-| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Python | 30,223 | 34 stars today | Data validation using Python type hints |
-| 3 | [apache/kafka](https://github.com/apache/kafka) | Java | 34,470 | 17 stars today | Apache Kafka - A distributed event streaming platform |
-| 4 | [solidjs/solid](https://github.com/solidjs/solid) | TypeScript | 37,216 | 1 star today | A declarative, efficient, and flexible JavaScript library for building user i... |
-| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | JavaScript | 90,252 | 24 stars today | web development for the rest of us |
-| 6 | [golang/go](https://github.com/golang/go) | Go | 138,424 | 45 stars today | The Go programming language |
-| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | C++ | 29,186 | 5 stars today | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Libr... |
-| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | Python | 99,449 | 55 stars today | A high-throughput and memory-efficient inference and serving engine for LLMs |
-| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | 215,192 | 139 stars today | Fair-code workflow automation platform with native AI capabilities. Combine v... |
-| 10 | [electron/electron](https://github.com/electron/electron) | C++ | 124,545 | 17 stars today | Build cross-platform desktop apps with JavaScript, HTML, and CSS |
+| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | 170,302 | 1,251 stars today | An AI skill that provides design intelligence for building professional UI/UX... |
+| 2 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | 9,515 | 560 stars today | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| 3 | [google/skills](https://github.com/google/skills) | Python | 27,502 | 267 stars today | Agent Skills for Google products and technologies |
+| 4 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | 12,420 | 1,669 stars today | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, ... |
+| 5 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | 129,465 | 422 stars today | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 6 | [stablyai/orca](https://github.com/stablyai/orca) | TypeScript | 211,295 | 3,035 stars today | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Cod... |
+| 7 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | 10,232 | 986 stars today | Reverse engineer any website into a typed API client. Works with Claude Code,... |
+| 8 | [f/prompts.chat](https://github.com/f/prompts.chat) | MDX | 181,226 | 127 stars today | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the... |
+| 9 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Python | 102,022 | 450 stars today | real time face swap and one-click video deepfake with only a single image |
+| 10 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 60,905 | 444 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architectur... |
 
 ---
 
 ## 历史归档
 
+- [2026-12-25](daily/2026-12-25.md)
 - [2026-12-24](daily/2026-12-24.md)
 - [2026-12-23](daily/2026-12-23.md)
 - [2026-12-22](daily/2026-12-22.md)
@@ -54,8 +55,7 @@
 - [2026-11-26](daily/2026-11-26.md)
 - [2026-11-25](daily/2026-11-25.md)
 - [2026-11-24](daily/2026-11-24.md)
-- [2026-11-23](daily/2026-11-23.md)
-- ... 共 85 天，查看 [daily/](daily/) 目录
+- ... 共 86 天，查看 [daily/](daily/) 目录
 
 ---
 
