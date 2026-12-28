@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-27**
+**最新更新：2026-12-28**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | 19,733 | 1,276 stars today | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chin... |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 8,115 | 512 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, a... |
-| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | 173,094 | 1,299 stars today | An AI skill that provides design intelligence for building professional UI/UX... |
-| 4 | [google/or-tools](https://github.com/google/or-tools) | C++ | 15,381 | 207 stars today | Google's Operations Research tools: |
-| 5 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | 13,032 | 1,380 stars today | Reverse engineer any website into a typed API client. Works with Claude Code,... |
-| 6 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | TypeScript | 11,041 | 253 stars today |  |
-| 7 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 26,874 | 938 stars today | The Open Standard for Generative UI |
-| 8 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 61,941 | 433 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architectur... |
-| 9 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | 10,821 | 740 stars today | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
-| 10 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | Python | 6,528 | 906 stars today | Open-source, end-to-end platform for evaluating, observing, and improving LLM... |
+| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | 21,364 | 1,579 stars today | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chin... |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 9,298 | 770 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, a... |
+| 3 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | 127,073 | 1,913 stars today | Give your AI agent eyes to see the entire internet. Read & search Twitter, Re... |
+| 4 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | 8,178 | 675 stars today | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-... |
+| 5 | [google/or-tools](https://github.com/google/or-tools) | C++ | 16,058 | 649 stars today | Google's Operations Research tools: |
+| 6 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | 87,374 | 963 stars today | Transforms complex documents like PDFs and Office docs into LLM-ready markdow... |
+| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | 11,394 | 504 stars today | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| 8 | [openai/whisper](https://github.com/openai/whisper) | Python | 116,405 | 204 stars today | Robust Speech Recognition via Large-Scale Weak Supervision |
+| 9 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Python | 1,286 | 227 stars today | Open-source anti-detect fingerprint browser built on patched Chromium — isola... |
+| 10 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | JavaScript | 14,838 | 1,529 stars today | We're rebuilding and open-sourcing the world’s software from scratch. |
 
 ---
 
 ## 历史归档
 
+- [2026-12-28](daily/2026-12-28.md)
 - [2026-12-27](daily/2026-12-27.md)
 - [2026-12-26](daily/2026-12-26.md)
 - [2026-12-25](daily/2026-12-25.md)
@@ -54,8 +55,7 @@
 - [2026-11-29](daily/2026-11-29.md)
 - [2026-11-28](daily/2026-11-28.md)
 - [2026-11-27](daily/2026-11-27.md)
-- [2026-11-26](daily/2026-11-26.md)
-- ... 共 88 天，查看 [daily/](daily/) 目录
+- ... 共 89 天，查看 [daily/](daily/) 目录
 
 ---
 
