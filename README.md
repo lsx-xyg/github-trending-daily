@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2026-12-31**
+**最新更新：2027-01-01**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 33,014 | 2,574 stars today | Cursor plugin specification and official plugins |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 14,994 | 2,326 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, a... |
-| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 362,594 | 1,689 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| 4 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Python | 46,847 | 495 stars today | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voic... |
-| 5 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | 134,154 | 1,065 stars today | The design vocabulary for your coding agent. Steer with polish and bolder, re... |
-| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 32,299 | 2,052 stars today | Autonomous Hacking Agent for Red Team |
-| 7 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Go | 97,288 | 635 stars today | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) e... |
-| 8 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | HTML | 5,789 | 1,024 stars today | Paused. Updates: thisnick.me/updates |
-| 9 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | JavaScript | 70,051 | 313 stars today | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analyt... |
-| 10 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | 89,892 | 403 stars today | Transforms complex documents like PDFs and Office docs into LLM-ready markdow... |
+| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 16,065 | 1,260 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, a... |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 363,715 | 1,489 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| 3 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | 56,062 | 207 stars today | Shannon is an AI pentester for web applications and APIs. It analyzes your so... |
+| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | 90,680 | 968 stars today | Transforms complex documents like PDFs and Office docs into LLM-ready markdow... |
+| 5 | [soxoj/maigret](https://github.com/soxoj/maigret) | Python | 43,035 | 152 stars today | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
+| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 227,478 | 1,189 stars today | Firecrawl is the knowledge infrastructure to make your agents smarter. It con... |
+| 7 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | 9,707 | 318 stars today | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3... |
+| 8 | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | Go | 8,807 | 35 stars today | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
+| 9 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Python | 88,365 | 376 stars today | An open-source long-horizon SuperAgent harness that researches, codes, and cr... |
+| 10 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | 7,960 | 1,774 stars today | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linu... |
 
 ---
 
 ## 历史归档
 
+- [2027-01-01](daily/2027-01-01.md)
 - [2026-12-31](daily/2026-12-31.md)
 - [2026-12-30](daily/2026-12-30.md)
 - [2026-12-29](daily/2026-12-29.md)
@@ -54,8 +55,7 @@
 - [2026-12-04](daily/2026-12-04.md)
 - [2026-12-03](daily/2026-12-03.md)
 - [2026-12-01](daily/2026-12-01.md)
-- [2026-11-30](daily/2026-11-30.md)
-- ... 共 92 天，查看 [daily/](daily/) 目录
+- ... 共 93 天，查看 [daily/](daily/) 目录
 
 ---
 
