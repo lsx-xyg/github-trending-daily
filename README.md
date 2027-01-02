@@ -2,7 +2,7 @@
 
 每日自动收集 GitHub Trending 项目，防止错过。
 
-**最新更新：2027-01-01**
+**最新更新：2027-01-02**
 
 ---
 
@@ -10,21 +10,22 @@
 
 | # | 仓库 | 语言 | Star | 今日新增 | 描述 |
 |---|---|---|---|---|---|
-| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 16,065 | 1,260 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, a... |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 363,715 | 1,489 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| 3 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | 56,062 | 207 stars today | Shannon is an AI pentester for web applications and APIs. It analyzes your so... |
-| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | 90,680 | 968 stars today | Transforms complex documents like PDFs and Office docs into LLM-ready markdow... |
-| 5 | [soxoj/maigret](https://github.com/soxoj/maigret) | Python | 43,035 | 152 stars today | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 227,478 | 1,189 stars today | Firecrawl is the knowledge infrastructure to make your agents smarter. It con... |
-| 7 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | 9,707 | 318 stars today | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3... |
-| 8 | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | Go | 8,807 | 35 stars today | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
-| 9 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Python | 88,365 | 376 stars today | An open-source long-horizon SuperAgent harness that researches, codes, and cr... |
-| 10 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | 7,960 | 1,774 stars today | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linu... |
+| 1 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | 9,808 | 1,564 stars today | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linu... |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 365,017 | 1,051 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 228,455 | 909 stars today | Firecrawl is the knowledge infrastructure to make your agents smarter. It con... |
+| 4 | [t8y2/motty](https://github.com/t8y2/motty) | Go | 7,000 | 124 stars today | SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native windo... |
+| 5 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Rust | 42,523 | 45 stars today | Hundreds of models & providers. One command to find what runs on your hardware. |
+| 6 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | Python | 28,407 | 362 stars today | See, listen, and speak while thinking and acting. |
+| 7 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | 56,521 | 444 stars today | Shannon is an AI pentester for web applications and APIs. It analyzes your so... |
+| 8 | [soxoj/maigret](https://github.com/soxoj/maigret) | Python | 43,846 | 684 stars today | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
+| 9 | [google/osv-scanner](https://github.com/google/osv-scanner) | Go | 12,692 | 144 stars today | Vulnerability scanner written in Go which uses the data provided byhttps://os... |
+| 10 | [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | Rust | 73,663 | 161 stars today | Truly independent web browser |
 
 ---
 
 ## 历史归档
 
+- [2027-01-02](daily/2027-01-02.md)
 - [2027-01-01](daily/2027-01-01.md)
 - [2026-12-31](daily/2026-12-31.md)
 - [2026-12-30](daily/2026-12-30.md)
@@ -54,8 +55,7 @@
 - [2026-12-05](daily/2026-12-05.md)
 - [2026-12-04](daily/2026-12-04.md)
 - [2026-12-03](daily/2026-12-03.md)
-- [2026-12-01](daily/2026-12-01.md)
-- ... 共 93 天，查看 [daily/](daily/) 目录
+- ... 共 94 天，查看 [daily/](daily/) 目录
 
 ---
 
